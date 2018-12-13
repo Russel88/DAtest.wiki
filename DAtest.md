@@ -1,5 +1,3 @@
-DAtest
-======
 
 This is a package for **comparing** different differential abundance methods
 used in microbial marker-gene (e.g. 16S rRNA), RNA-seq and
