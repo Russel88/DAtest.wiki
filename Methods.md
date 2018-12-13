@@ -1,5 +1,6 @@
 
 <sub>
+<sup>
 <table>
 <thead>
 <tr class="header">
@@ -396,6 +397,7 @@
 </tr>
 </tbody>
 </table>
+</sup>
 </sub>
 
 ##### Table descriptions:
