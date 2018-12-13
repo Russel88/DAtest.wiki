@@ -1,7 +1,3 @@
-Implemented methods
-===================
-
-### Methods:
 
 <sub>
 <table>
