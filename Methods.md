@@ -1,13 +1,9 @@
 Implemented methods
 ===================
 
-### Is your favorite method missing?
-
-Either add it yourself [(see under 'Extra features')](https://github.com/Russel88/DAtest/wiki/extra),
-or suggest it in a [GitHub issue](https://github.com/Russel88/DAtest/issues)
-
 ### Methods:
 
+<sub>
 <table>
 <thead>
 <tr class="header">
@@ -404,6 +400,7 @@ or suggest it in a [GitHub issue](https://github.com/Russel88/DAtest/issues)
 </tr>
 </tbody>
 </table>
+</sub>
 
 ##### Table descriptions:
 
@@ -430,3 +427,9 @@ the paired argument (e.g. subjects). The test statistic first finds the
 log-ratio between the two predictor levels (e.g. case and control) for
 each level of the paired argument and the final statistic is the mean of
 these log-ratios.
+
+### Is your favorite method missing?
+
+Either add it yourself [(see under 'Extra features')](https://github.com/Russel88/DAtest/wiki/extra),
+or suggest it in a [GitHub issue](https://github.com/Russel88/DAtest/issues)
+
