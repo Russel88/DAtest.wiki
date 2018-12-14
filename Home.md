@@ -17,4 +17,5 @@
 # Extra features
 * [Extra features](https://github.com/Russel88/DAtest/wiki/extra-features)
 
-If you find bugs or have suggestions for features, please post them as [GitHub issues](https://github.com/Russel88/DAtest/issues)
+# Bugs or ideas?
+* If you find bugs or have suggestions for features, please post them as [GitHub issues](https://github.com/Russel88/DAtest/issues)
