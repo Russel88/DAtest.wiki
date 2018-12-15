@@ -6,13 +6,17 @@
 # Installation
 * [How to install the package](https://github.com/Russel88/DAtest/wiki/installation)
 
+# How to use this package
+* [A typical workflow](https://github.com/Russel88/DAtest/wiki/usage#typical-workflow)
+* [Main functions](https://github.com/Russel88/DAtest/wiki/usage#main-functions)
+    * [Paired or blocked data](https://github.com/Russel88/DAtest/wiki/usage#paired-or-blocked-data)
+    * [Covariates](https://github.com/Russel88/DAtest/wiki/usage#covariates)
+    * [Multi-class predictors](https://github.com/Russel88/DAtest/wiki/usage#multi-class-predictors)
+    * [Absolute abundances or external normalization](https://github.com/Russel88/DAtest/wiki/usage#absolute-abundances-or-external-normalization)
+
 # Methods
 * [Implemented methods](https://github.com/Russel88/DAtest/wiki/methods)
 * [Add additional methods](https://github.com/Russel88/DAtest/wiki/methods#is-your-favorite-method-missing)
-
-# How to use this package
-* [A short introduction](https://github.com/Russel88/DAtest/wiki/usage#short-introduction)
-* [A longer introduction](https://github.com/Russel88/DAtest/wiki/usage#long-introduction)
 
 # Extra features
 * [Plot p-value histograms for all the non-spiked features](https://github.com/Russel88/DAtest/wiki/extra-features#plot-p-value-histograms-for-all-the-non-spiked-features)
