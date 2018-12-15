@@ -8,11 +8,14 @@
 
 # How to use this package
 * [A typical workflow](https://github.com/Russel88/DAtest/wiki/usage#typical-workflow)
+* [Understand output of the testDAfunctions](https://github.com/Russel88/DAtest/wiki/usage#main-functions)
 * [Main functions](https://github.com/Russel88/DAtest/wiki/usage#main-functions)
-    * [Paired or blocked data](https://github.com/Russel88/DAtest/wiki/usage#paired-or-blocked-data)
-    * [Covariates](https://github.com/Russel88/DAtest/wiki/usage#covariates)
-    * [Multi-class predictors](https://github.com/Russel88/DAtest/wiki/usage#multi-class-predictors)
-    * [Absolute abundances or external normalization](https://github.com/Russel88/DAtest/wiki/usage#absolute-abundances-or-external-normalization)
+* [Paired or blocked data](https://github.com/Russel88/DAtest/wiki/usage#paired-or-blocked-data)
+* [Covariates](https://github.com/Russel88/DAtest/wiki/usage#covariates)
+* [Multi-class predictors](https://github.com/Russel88/DAtest/wiki/usage#multi-class-predictors)
+* [Absolute abundances or external normalization](https://github.com/Russel88/DAtest/wiki/usage#absolute-abundances-or-external-normalization)
+* [Large datasets (more than 2k features)](https://github.com/Russel88/DAtest/wiki/usage#large-datasets)
+* [If you have a phyloseq object](https://github.com/Russel88/DAtest/wiki/usage#if-you-have-a-phyloseq-object)
 
 # Methods
 * [Implemented methods](https://github.com/Russel88/DAtest/wiki/methods)
