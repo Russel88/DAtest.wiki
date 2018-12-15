@@ -8,7 +8,7 @@
 
 # How to use this package
 * [A typical workflow](https://github.com/Russel88/DAtest/wiki/usage#typical-workflow)
-* [Understand output of the testDAfunctions](https://github.com/Russel88/DAtest/wiki/usage#main-functions)
+* [Understand output of the testDA function](https://github.com/Russel88/DAtest/wiki/usage#understand-output-of-the-testda-function)
 * [Main functions](https://github.com/Russel88/DAtest/wiki/usage#main-functions)
 * [Paired or blocked data](https://github.com/Russel88/DAtest/wiki/usage#paired-or-blocked-data)
 * [Covariates](https://github.com/Russel88/DAtest/wiki/usage#covariates)
