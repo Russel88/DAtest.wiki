@@ -53,7 +53,7 @@ list with vectors). It is OK if your function doesn't use
 `paired`/`covars`, but they have to be there in the arguments. The
 output from the user-defined function should be a data.frame that at
 least includes: The names of the features ("Feature"), nominal p-values
-("pval"), and name of method ("Method").
+("pval"), and adjusted p-values ("pval.adj"), and name of method ("Method").
 
 See example below on how to include a simple t-test on relative
 abundances:
@@ -77,6 +77,7 @@ abundances:
       # Collect and return data
       df <- data.frame(Feature = rownames(count_table),
                        pval = pvals)
+      df$pval.adj <- p.adjust(df$pval, method = "fdr")
       df$Method <- "My own t-test"
       return(df)
       
