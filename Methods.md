@@ -34,6 +34,26 @@
 <td align="left">Gaussian</td>
 </tr>
 <tr class="even">
+<td>ANOVA - ALR</td>
+<td align="left"><a href="https://en.wikipedia.org/wiki/Analysis_of_variance">aov</a></td>
+<td align="left">Multi-class</td>
+<td align="left">No</td>
+<td align="left">Yes</td>
+<td align="left">ALR</td>
+<td align="left"></td>
+<td align="left">Gaussian</td>
+</tr>
+<tr class="odd">
+<td>ANOVA - CLR</td>
+<td align="left"><a href="https://en.wikipedia.org/wiki/Analysis_of_variance">aov</a></td>
+<td align="left">Multi-class</td>
+<td align="left">No</td>
+<td align="left">Yes</td>
+<td align="left">CLR</td>
+<td align="left"></td>
+<td align="left">Gaussian</td>
+</tr>
+<tr class="even">
 <td>ANOVA log</td>
 <td align="left"><a href="https://en.wikipedia.org/wiki/Analysis_of_variance">lao</a></td>
 <td align="left">Multi-class</td>
@@ -224,6 +244,26 @@
 <td align="left">Gaussian</td>
 </tr>
 <tr class="odd">
+<td>LIMMA - ALR</td>
+<td align="left"><a href="https://link.springer.com/chapter/10.1007%2F0-387-29362-0_23?LI=true">lim</a></td>
+<td align="left">All</td>
+<td align="left">Yes, as random effects</td>
+<td align="left">Yes</td>
+<td align="left">ALR</td>
+<td align="left"></td>
+<td align="left">Gaussian</td>
+</tr>
+<tr class="even">
+<td>LIMMA - CLR</td>
+<td align="left"><a href="https://link.springer.com/chapter/10.1007%2F0-387-29362-0_23?LI=true">lim</a></td>
+<td align="left">All</td>
+<td align="left">Yes, as random effects</td>
+<td align="left">Yes</td>
+<td align="left">CLR</td>
+<td align="left"></td>
+<td align="left">Gaussian</td>
+</tr>
+<tr class="odd">
 <td>LIMMA log</td>
 <td align="left"><a href="https://link.springer.com/chapter/10.1007%2F0-387-29362-0_23?LI=true">lli</a></td>
 <td align="left">All</td>
@@ -260,6 +300,26 @@
 <td align="left">Yes, as random effects</td>
 <td align="left">Yes</td>
 <td align="left">TSS (2)</td>
+<td align="left"></td>
+<td align="left">Gaussian</td>
+</tr>
+<tr class="odd">
+<td>Linear regression - ALR</td>
+<td align="left"><a href="https://en.wikipedia.org/wiki/Linear_regression">lrm</a></td>
+<td align="left">All</td>
+<td align="left">Yes, as random effects</td>
+<td align="left">Yes</td>
+<td align="left">ALR</td>
+<td align="left"></td>
+<td align="left">Gaussian</td>
+</tr>
+<tr class="even">
+<td>Linear regression - CLR</td>
+<td align="left"><a href="https://en.wikipedia.org/wiki/Linear_regression">lrm</a></td>
+<td align="left">All</td>
+<td align="left">Yes, as random effects</td>
+<td align="left">Yes</td>
+<td align="left">CLR</td>
 <td align="left"></td>
 <td align="left">Gaussian</td>
 </tr>
@@ -364,6 +424,26 @@
 <td align="left">Gaussian</td>
 </tr>
 <tr class="odd">
+<td>Welch t.test - ALR</td>
+<td align="left"><a href="https://en.wikipedia.org/wiki/Welch%27s_t-test">ttt</a></td>
+<td align="left">Two-class</td>
+<td align="left">Yes</td>
+<td align="left">No</td>
+<td align="left">ALR</td>
+<td align="left"></td>
+<td align="left">Gaussian</td>
+</tr>
+<tr class="even">
+<td>Welch t.test - CLR</td>
+<td align="left"><a href="https://en.wikipedia.org/wiki/Welch%27s_t-test">ttt</a></td>
+<td align="left">Two-class</td>
+<td align="left">Yes</td>
+<td align="left">No</td>
+<td align="left">CLR</td>
+<td align="left"></td>
+<td align="left">Gaussian</td>
+</tr>
+<tr class="odd">
 <td>Welch t.test log</td>
 <td align="left"><a href="https://en.wikipedia.org/wiki/Welch%27s_t-test">ltt</a></td>
 <td align="left">Two-class</td>
@@ -410,6 +490,8 @@
 -   RLE: Relative Log Expression
 -   CSS: Cumulative Sum Scaling
 -   ILR: Isometric Log-Ratio
+-   ALR: Additive Log-Ratio
+-   CLR: Centered Log-Ratio
 
 #### Paired permutation test
 
