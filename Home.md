@@ -22,6 +22,7 @@
 * [Add additional methods](https://github.com/Russel88/DAtest/wiki/methods#is-your-favorite-method-missing)
 
 # Extra features
+* [Pre-process data](https://github.com/Russel88/DAtest/wiki/extra-features#pre-process-data)
 * [Plot p-value histograms for all the non-spiked features](https://github.com/Russel88/DAtest/wiki/extra-features#plot-p-value-histograms-for-all-the-non-spiked-features)
 * [Post-hoc tests for linear models and ANOVAs](https://github.com/Russel88/DAtest/wiki/extra-features#post-hoc-tests-for-linear-models-and-anovas)
 * [Test significance of covariates](https://github.com/Russel88/DAtest/wiki/extra-features#test-significance-of-covars)
