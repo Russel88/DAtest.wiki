@@ -9,7 +9,7 @@ A simple workflow would be to:
     -   Check out your final results.
 
 #### Details
-`testDA` requires two inputs: First is a data.frame with the count-table, with samples as columns and features as rows. The data are by default assumed to be raw counts and compositional. If the data has been normalized externally or represent absolute abundances see [here](https://github.com/Russel88/DAtest/wiki/usage#absolute-abundances-or-external-normalization). The second is the `predictor` of interest (e.g. control/treatment). This should be a vector in the same order as the columns in the count-table.
+`testDA` requires two inputs: First is a data.frame with the count-table, with samples as columns and features as rows. The data are by default assumed to be raw counts and compositional. If the data has been normalized externally or represent absolute abundances see [here](https://github.com/Russel88/DAtest/wiki/usage#absolute-abundances-or-external-normalization). It is advised to trim low abundant features from the dataset before running these analyses. See [here for a convenient function](https://github.com/Russel88/DAtest/wiki/Extra-features#pre-process-data). The second is the `predictor` of interest (e.g. control/treatment). This should be a vector in the same order as the columns in the count-table.
 
 If `df` is the data.frame with the raw counts and `vec` is the predictor this would be the workflow:
 
