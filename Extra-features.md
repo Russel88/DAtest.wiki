@@ -1,3 +1,13 @@
+### Pre-process data
+It is advised to filter low abundant features before running any analyses. `preDA` is a convenient function for doing this. It accepts the same input as `testDA`. It is grouping all the counts of the filtered features in a single feature named "Others". This is ensures that the total counts per sample is retained, such that filtering doesn't affect non-filtered features after normalization. Filtering can be based on number
+of samples the features are present in, the total number of reads for
+the features, the mean relative abundance of the features, or a
+combination of all three.
+
+    data.new <- preDA(data, min.samples = 2, min.reads = 10, min.abundance = 0) 
+
+The above retains features that are at least present in two samples **and** at least have at total count of 10 across all samples.
+
 ### Plot p-value histograms for all the non-spiked features
 
     # When mytest is the output from the testDA function:
