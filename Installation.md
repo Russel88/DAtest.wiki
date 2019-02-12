@@ -23,7 +23,7 @@ in the paper. The developmental version also includes additional methods and sev
     
     BiocManager::install(c("DESeq2","limma","edgeR","metagenomeSeq","baySeq","ALDEx2"))
 
-    install.packages(c("samr","pscl","statmod","mvabund"))) 
+    install.packages(c("samr","pscl","statmod","mvabund"))
 
 **Note:** If installation fails for any of these additional
 packages, do not despair. `DAtest` will work seamlessly,
