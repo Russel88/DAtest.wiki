@@ -1,6 +1,6 @@
 It is advised not to have any packages loaded when installing DAtest.
 
-### Install DAtest by itself, and install suggested packages one-by-one:
+### First install DAtest:
 
     if (!requireNamespace("devtools")) install.packages("devtools")
 
@@ -17,7 +17,7 @@ Discovery Rate (FDR), spike detect rate (empirical power) and Area under
 the ROC Curve (AUC). The general approach is still the same as described
 in the paper. The developmental version also includes additional methods and several bug fixes. See details on the changes [here](https://github.com/Russel88/DAtest/releases).
 
-#### The following packages are suggested and are needed for *full* functionality
+#### The following packages are suggested and are needed for full functionality
 
     if (!requireNamespace("BiocManager")) install.packages("BiocManager")
     
