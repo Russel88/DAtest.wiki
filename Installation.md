@@ -1,15 +1,10 @@
 It is advised not to have any packages loaded when installing DAtest.
 
-### Either install DAtest and all depending and suggested packages for full functionality (recommended):
-
-    if (!requireNamespace("devtools")) install.packages("devtools")
-    devtools::install_github("Russel88/DAtest", dependencies = c("Depends", "Imports", "Suggests"))
-
-### Or install DAtest by itself, and install suggested packages one-by-one:
+## Install DAtest by itself, and install suggested packages one-by-one:
 
     if (!requireNamespace("devtools")) install.packages("devtools")
 
-    # Developmental version:
+    # Developmental version (recommended):
     devtools::install_github("Russel88/DAtest")
 
     # Version associated with bioRxiv paper:
