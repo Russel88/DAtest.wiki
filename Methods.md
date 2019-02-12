@@ -1,4 +1,7 @@
+**Note:** *mvabund* and *baySeq* are not included by default in the various functions, as they are slow. They can be included by including "mva" and "bay", respectively, in the `tests` argument.
 
+----------------
+### Overview of methods
 <table>
 <thead>
 <tr class="header">
@@ -64,7 +67,7 @@
 <td align="left">Gaussian</td>
 </tr>
 <tr class="odd">
-<td>ANOVA log2</td>
+<td>ANOVA log #2</td>
 <td align="left"><a href="https://en.wikipedia.org/wiki/Analysis_of_variance">lao2</a></td>
 <td align="left">Multi-class</td>
 <td align="left">No</td>
@@ -274,7 +277,7 @@
 <td align="left">Gaussian</td>
 </tr>
 <tr class="even">
-<td>LIMMA log2</td>
+<td>LIMMA log #2</td>
 <td align="left"><a href="https://link.springer.com/chapter/10.1007%2F0-387-29362-0_23?LI=true">lli2</a></td>
 <td align="left">All</td>
 <td align="left">Yes, as random effects</td>
@@ -334,7 +337,7 @@
 <td align="left">Gaussian</td>
 </tr>
 <tr class="even">
-<td>Linear regression log2</td>
+<td>Linear regression log #2</td>
 <td align="left"><a href="https://en.wikipedia.org/wiki/Linear_regression">llm2</a></td>
 <td align="left">All</td>
 <td align="left">Yes, as random effects</td>
@@ -454,7 +457,7 @@
 <td align="left">Gaussian</td>
 </tr>
 <tr class="even">
-<td>Welch t.test log2</td>
+<td>Welch t.test log #2</td>
 <td align="left"><a href="https://en.wikipedia.org/wiki/Welch%27s_t-test">ltt2</a></td>
 <td align="left">Two-class</td>
 <td align="left">Yes</td>
@@ -478,11 +481,11 @@
 
 ##### Table descriptions:
 
--   1: Log of library sizes used as offset when `relative = TRUE`
--   2: None when `relative = FALSE`
--   3: Log transformation is done before normalization
--   4: This can be be changed to TSS or TMM
--   5: This version of DESeq2 uses manual geometric means which handle
+-   (1): Log of library sizes used as offset when `relative = TRUE`
+-   (2): None when `relative = FALSE`
+-   (3): Log transformation is done before normalization (as opposed to after)
+-   (4): This can be be changed to TSS or TMM
+-   (5): This version of DESeq2 uses manual geometric means which handle
     zeroes differently than the default. See more
     [here](https://github.com/joey711/phyloseq/issues/387)
 -   TSS: Total Sum Scaling
