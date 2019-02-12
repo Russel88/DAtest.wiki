@@ -1,12 +1,15 @@
 It is advised not to have any packages loaded when installing DAtest.
-Installation of DAtest and all dependencies has been tested to work on a
-clean R version 3.5.1 by installing in the following order:
 
-The DAtest package:
+### Either install DAtest and all depending and suggested packages for full functionality (recommended):
+
+    if (!requireNamespace("devtools")) install.packages("devtools")
+    devtools::install_github("Russel88/DAtest", dependencies = c("Depends", "Imports", "Suggests"))
+
+### Or install DAtest by itself, and install suggested packages one-by-one:
 
     if (!requireNamespace("devtools")) install.packages("devtools")
 
-    # Developmental version (this tutorial is written for this version, recommended):
+    # Developmental version:
     devtools::install_github("Russel88/DAtest")
 
     # Version associated with bioRxiv paper:
@@ -19,20 +22,13 @@ Discovery Rate (FDR), spike detect rate (empirical power) and Area under
 the ROC Curve (AUC). The general approach is still the same as described
 in the paper. The developmental version also includes additional methods and several bug fixes. See details on the changes [here](https://github.com/Russel88/DAtest/releases).
 
-#### The following packages are needed for *full* functionality
+#### The following packages are suggested and are needed for *full* functionality
 
     if (!requireNamespace("BiocManager")) install.packages("BiocManager")
     
-    BiocManager::install(c("DESeq2","limma","edgeR","metagenomeSeq","baySeq","ALDEx2","qvalue","impute"))
+    BiocManager::install(c("DESeq2","limma","edgeR","metagenomeSeq","baySeq","ALDEx2"))
 
     install.packages(c("samr","pscl","statmod","mvabund"))) 
-
-    # RAIDA has to be installed from external sources:
-    ## Dependencies (after the bioconductor packages are installed)
-    install.packages(c("shiny","exactRankTests","openxlsx","protoclust","DT","coin","stringr"))
-
-    ## RAIDA:
-    install.packages("https://cals.arizona.edu/~anling/software/RAIDA_1.0.tar.gz",repos = NULL)
 
 **Note:** If installation fails for any of these additional
 packages, do not despair. `DAtest` will work seamlessly,
