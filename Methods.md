@@ -1,4 +1,4 @@
-**Note:** *mvabund* and *baySeq* are not included by default in the various functions, as they are slow. They can be included by including "mva" and "bay", respectively, in the `tests` argument.
+**Note:** *mvabund* is not included by default in the various functions, as it is slow. It can be included by including "mva" in the `tests` argument.
 
 ----------------
 ### Overview of methods
