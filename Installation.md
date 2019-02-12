@@ -1,6 +1,6 @@
 It is advised not to have any packages loaded when installing DAtest.
 
-## Install DAtest by itself, and install suggested packages one-by-one:
+### Install DAtest by itself, and install suggested packages one-by-one:
 
     if (!requireNamespace("devtools")) install.packages("devtools")
 
