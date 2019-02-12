@@ -20,4 +20,4 @@ Russel et al. (2018) DAtest: A framework for choosing differential abundance or 
 If relevant, remember to also cite the method you end up using for your final analysis (See [implemented methods](https://github.com/Russel88/DAtest/wiki/methods) for links).
 
 ## Assumptions
-The method assumes that most features are NOT associated with the predictor. It is therefore advised to first run an ordination or similar (PCA/PCoA) and if there is clear separation associated with the predictor, DAtest should not be used.
+The method assumes that most features are NOT associated with the predictor. It is therefore advised to first run an ordination (PCA/PCoA) or similar and if there is clear separation associated with the predictor, DAtest should not be used. In this case, only the False Positive Rate (FPR) can be used.
