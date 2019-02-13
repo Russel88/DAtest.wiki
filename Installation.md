@@ -21,7 +21,7 @@ in the paper. The developmental version also includes additional methods and sev
 
     if (!requireNamespace("BiocManager")) install.packages("BiocManager")
     
-    BiocManager::install(c("DESeq2","limma","edgeR","metagenomeSeq","baySeq","ALDEx2"))
+    BiocManager::install(c("DESeq2","limma","edgeR","metagenomeSeq","baySeq","ALDEx2","impute"))
 
     install.packages(c("samr","pscl","statmod","mvabund"))
 
