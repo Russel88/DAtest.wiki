@@ -499,6 +499,6 @@ these log-ratios.
 
 ### Is your favorite method missing?
 
-Either add it yourself [(see under 'Extra features')](https://github.com/Russel88/DAtest/wiki/extra),
+Either add it yourself [(see under 'Extra features')](https://github.com/Russel88/DAtest/wiki/extra-features#adding-user-defined-methods),
 or suggest it in a [GitHub issue](https://github.com/Russel88/DAtest/issues)
 
