@@ -397,16 +397,6 @@
 <td align="left">Nonparametric</td>
 </tr>
 <tr class="even">
-<td>RAIDA</td>
-<td align="left"><a href="https://academic.oup.com/bioinformatics/article/31/14/2269/256302/A-robust-approach-for-identifying-differentially">rai</a></td>
-<td align="left">Two-class</td>
-<td align="left">No</td>
-<td align="left">No</td>
-<td align="left">Ratio</td>
-<td align="left"></td>
-<td align="left">Zero-inflated Lognormal</td>
-</tr>
-<tr class="odd">
 <td>SAMseq</td>
 <td align="left"><a href="http://statweb.stanford.edu/~tibs/SAM/">sam</a></td>
 <td align="left">All</td>
@@ -416,7 +406,7 @@
 <td align="left"></td>
 <td align="left">Nonparametric</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Welch t.test</td>
 <td align="left"><a href="https://en.wikipedia.org/wiki/Welch%27s_t-test">ttt</a></td>
 <td align="left">Two-class</td>
@@ -426,7 +416,7 @@
 <td align="left"></td>
 <td align="left">Gaussian</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Welch t.test - ALR</td>
 <td align="left"><a href="https://en.wikipedia.org/wiki/Welch%27s_t-test">ttt</a></td>
 <td align="left">Two-class</td>
@@ -436,7 +426,7 @@
 <td align="left"></td>
 <td align="left">Gaussian</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Welch t.test - CLR</td>
 <td align="left"><a href="https://en.wikipedia.org/wiki/Welch%27s_t-test">ttt</a></td>
 <td align="left">Two-class</td>
@@ -446,7 +436,7 @@
 <td align="left"></td>
 <td align="left">Gaussian</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Welch t.test log</td>
 <td align="left"><a href="https://en.wikipedia.org/wiki/Welch%27s_t-test">ltt</a></td>
 <td align="left">Two-class</td>
@@ -456,7 +446,7 @@
 <td align="left">Log (3)</td>
 <td align="left">Gaussian</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Welch t.test log #2</td>
 <td align="left"><a href="https://en.wikipedia.org/wiki/Welch%27s_t-test">ltt2</a></td>
 <td align="left">Two-class</td>
@@ -466,7 +456,7 @@
 <td align="left">Log</td>
 <td align="left">Gaussian</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Wilcoxon</td>
 <td align="left"><a href="https://en.wikipedia.org/wiki/Mann%E2%80%93Whitney_U_test">wil</a></td>
 <td align="left">Two-class</td>
