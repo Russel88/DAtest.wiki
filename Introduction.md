@@ -15,7 +15,7 @@ The method goes as follows:
 ## Cite
 Please cite the following publication if you use the DAtest package:
 
-Russel et al. (2018) DAtest: A framework for choosing differential abundance or expression method. biorXiv
+[Russel et al. (2018) DAtest: A framework for choosing differential abundance or expression method. biorXiv](https://doi.org/10.1101/241802 )
 
 If relevant, remember to also cite the method you end up using for your final analysis (See [implemented methods](https://github.com/Russel88/DAtest/wiki/methods) for links).
 
