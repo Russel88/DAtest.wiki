@@ -194,7 +194,7 @@ sum of the samples for "ttt", "ltt", "ltt2", "wil", "per", "lrm", "llm",
 "kru", and there will NOT be an offset of log(librarySize) for "neb",
 "poi", "qpo", "zpo" and "znb". Furthermore, tests that are specifically
 designed to handle sequence data are turned off: DESeq2, EdgeR,
-MetagenomeSeq, RAIDA, ALDEx2, baySeq, CLR/ALR methods. Therefore, the `data` is
+MetagenomeSeq, ALDEx2, baySeq, CLR/ALR methods. Therefore, the `data` is
 analysed as provided, except for the tests that log-transform the data:
 "ltt", "llm", "lli" and "lao".
 
