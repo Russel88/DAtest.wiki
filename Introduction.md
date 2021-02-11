@@ -20,4 +20,4 @@ Please cite the following publication if you use the DAtest package:
 If relevant, remember to also cite the method you end up using for your final analysis (See [implemented methods](https://github.com/Russel88/DAtest/wiki/methods) for links).
 
 ## Assumptions
-The method assumes that most features are NOT associated with the predictor. It is therefore advised to first run an ordination (PCA/PCoA) or similar and if there is clear separation associated with the predictor, DAtest should not be used. In this case, only the False Positive Rate (FPR) can be used.
+The method assumes that most features are NOT associated with the predictor. It is therefore advised to first run an ordination (PCA/PCoA), PERMANOVA or similar and if there is clear separation associated with the predictor, DAtest should not be used to choose a method. In this case, only the False Positive Rate (FPR) can be trusted, and it can be used to filter methods with a high FPR.
