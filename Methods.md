@@ -457,6 +457,16 @@
 <td align="left">Gaussian</td>
 </tr>
 <tr class="even">
+<td>Welch t.test Rank-normalization</td>
+<td align="left"><a href="https://doi.org/10.1093/bib/bbab059">ttr</a></td>
+<td align="left">Two-class</td>
+<td align="left">Yes</td>
+<td align="left">No</td>
+<td align="left">Rank</td>
+<td align="left"></td>
+<td align="left">(Gaussian)</td>
+</tr>
+<tr class="odd">
 <td>Wilcoxon</td>
 <td align="left"><a href="https://en.wikipedia.org/wiki/Mann%E2%80%93Whitney_U_test">wil</a></td>
 <td align="left">Two-class</td>
