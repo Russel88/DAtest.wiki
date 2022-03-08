@@ -17,6 +17,16 @@
 </thead>
 <tbody>
 <tr class="odd">
+<td>ANCOM-BC</td>
+<td align="left"><a href="https://www.nature.com/articles/s41467-020-17041-7">abc</a></td>
+<td align="left">All</td>
+<td align="left">No</td>
+<td align="left">Yes</td>
+<td align="left">Bias-correction</td>
+<td align="left"></td>
+<td align="left">Log-linear</td>
+</tr>
+<tr class="even">
 <td>ALDEx2</td>
 <td align="left"><a href="http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0067019">adx</a></td>
 <td align="left">Two-class</td>
